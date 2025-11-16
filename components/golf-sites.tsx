@@ -3,21 +3,21 @@ import { Card, CardContent } from '@/components/ui/card'
 const golfCourses = [
   {
     name: 'Tbilisi Hills Golf Club',
-    image: '/modern-luxury-golf-course-tbilisi-hills-caucasus-m.jpg',
+    image: '/images/Tbilisi Hills Golf Club.jpg',
     videoUrl: 'https://video.search.yahoo.com/search/video;_ylt=AwrFFFlfoxRpv44ByYhXNyoA;_ylu=Y29sbwNiZjEEcG9zAzEEdnRpZAMEc2VjA3BpdnM-?p=tbilisi+hills+golf+club+reviews&fr2=piv-web&type=E210US1377G91912&fr=mcafee#id=4&vid=6d9a2b85211b83c3e7a215338d893c38&action=view',
     description: "Georgia's first 18-hole championship course, built to European standards and a member of the European Tour Destinations network. Designed by Lassi Pekka Tilander, it stretches over 6,200 metres with dramatic views of Tbilisi and the Caucasus Mountains. A modern facility offering full practice areas, pro services, and a restaurant with panoramic views - the benchmark of golf in the South Caucasus.",
     features: 'Full practice areas, pro services, and restaurant with panoramic views',
   },
   {
     name: 'Paragraph Golf & Spa Tabori',
-    image: '/luxury-mountain-golf-resort-panoramic-views-pine-t.jpg',
+    image: '/images/Paragraph Tabori Golf & Spa Tbilisi.jpg',
     videoUrl: 'https://www.marriott.com/en-us/hotels/tbsap-paragraph-golf-and-spa-tabori-autograph-collection/photos/',
     description: 'Located on Mount Tabori above Tbilisi. This luxury resort redefines the urban escape with panoramic views, nature-infused design, and direct access to nature. The resort includes a 9-hole golf course designed by Golfplan, featuring dramatic elevation changes, undulating greens, mature pine trees, and stunning views over Tbilisi.',
     features: 'Nature-infused design, spa facilities, panoramic mountain views',
   },
   {
     name: 'Ambassador Kachreti Golf Club',
-    image: '/golf-course-in-vineyard-kakheti-wine-region-georgi.jpg',
+    image: '/images/Ambassadory Kachreti Golf Club.jpg',
     videoUrl: 'https://www.facebook.com/Ambassadorikachreti/videos/517455225993289/',
     description: "Located in the heart of Georgia's wine region Kakheti, this 9-hole championship (2,796 yards (Par 36) according to GolfPass) course offers a relaxed, resort-style golf experience surrounded by vineyards and rolling hills. Facilities include a driving range, pro lessons, and a mini-golf course of 18 holes. Golf shop on-site. The club is part of the Ambassador Kachreti Resort and is ideal for both leisure players and professionals seeking a scenic challenge.",
     features: 'Driving range, pro lessons, 18-hole mini-golf, golf shop on-site',

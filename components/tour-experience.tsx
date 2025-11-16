@@ -3,19 +3,19 @@ import { Card, CardContent } from '@/components/ui/card'
 const experiences = [
   {
     name: 'Mount Kazbegi Trip',
-    image: '/mount-kazbegi-gergeti-trinity-church-georgia-cauca.jpg',
+    image: '/images/Mount Kazbeg trip.png',
     videoUrl: 'https://video.search.yahoo.com/search/video;_ylt=Awriik3nshRpNkI5.GP7w8QF;_ylu=c2VjA3NlYXJjaAR2dGlkAw--;_ylc=X1MDOTY3ODEzMDcEX3IDMgRmcgNtY2FmZWUEZnIyA3A6cyx2OnYsbTpzYixyZ246dG9wBGdwcmlkA2dzWXZLTHhKVG4uTVA2eDYwRS5HQUEEbl9yc2x0AzAEbl9zdWdnAzAEb3JpZ2luA3ZpZGVvLnNlYXJjaC55YWhvby5jb20EcG9zAzAEcHFzdHIDBHBxc3RybAMwBHFzdHJsAzEzBHF1ZXJ5A21vdW50JTIwa2F6YmVnaQR0X3N0bXADMTc2Mjk2NDUxOQ--?p=mount+kazbegi&ei=UTF-8&fr2=p%3As%2Cv%3Av%2Cm%3Asb%2Crgn%3Atop&fr=mcafee&type=E210US1377G91912#id=17&vid=b67d24ef95a3b096349ebbf7fb74b760&action=view',
     description: 'Spectacular overnight tour to the iconic Gergeti Trinity Church with breathtaking mountain views',
   },
   {
     name: 'Gudauri Ski Resort',
-    image: '/gudauri-ski-resort-georgia-winter-mountain-skiing.jpg',
+    image: '/images/Gudauri ski resort.jpg',
     videoUrl: 'https://video.search.yahoo.com/search/video;_ylt=AwrFagM9U_9oFTsqDTv7w8QF;_ylu=c2VjA3NlYXJjaAR2dGlkAw--;_ylc=X1MDOTY3ODEzMDcEX3IDMgRmcgNtY2FmZWUEZnIyA3A6cyx2OnYsbTpzYixyZ246dG9wBGdwcmlkA0Y2TUZnY0Y2VFdlYmhZT2hXY3N6Q0EEbl9yc2x0AzAEbl9zdWdnAzAEb3JpZ2luA3ZpZGVvLnNlYXJjaC55YWhvby5jb20EcG9zAzAEcHFzdHIDBHBxc3RybAMwBHFzdHJsAzE4BHF1ZXJ5A3NraWluZyUyMGluJTIwR29kZXJkemkEdF9zdG1wAzE3NjE1NjM3ODM-?p=skiing+in+Goderdzi&ei=UTF-8&fr2=p%3As%2Cv%3Av%2Cm%3Asb%2Crgn%3Atop&fr=mcafee&type=E210US1377G91912-E210US1377G91912#id=10&vid=6d3c1387e141d13c143c7fe59404fc4f&action=view',
     description: 'Golf & Ski packages available January through April at one of the Caucasus finest ski resorts',
   },
   {
     name: 'Wine Tour in Kakheti',
-    image: '/kakheti-wine-region-georgia-vineyard-traditional-c.jpg',
+    image: '/images/Wine tour in Kakheti.jpg',
     videoUrl: 'https://video.search.yahoo.com/search/video;_ylt=AwrFZ3ihVP9o0R0qwxP7w8QF;_ylu=c2VjA3NlYXJjaAR2dGlkAw--;_ylc=X1MDOTY3ODEzMDcEX3IDMgRmcgNtY2FmZWUEZnIyA3A6cyx2OnYsbTpzYixyZ246dG9wBGdwcmlkA3lZelFGMWlKUTZXSU9ES2FwcU1xc0EEbl9yc2x0AzAEbl9zdWdnAzAEb3JpZ2luA3ZpZGVvLnNlYXJjaC55YWhvby5jb20EcG9zAzAEcHFzdHIDBHBxc3RybAMwBHFzdHJsAzU1BHF1ZXJ5A0RheSUyMFRyaXAlMjB0byUyMEtha2hldGklMjBXaW5lJTIwUmVnaW9uJTIwSW5jbHVkaW5nJTIwV2luZSUyMFRhc3RpbmdzBHRfc3RtcAMxNzYxNTY1MTU1?p=Day+Trip+to+Kakheti+Wine+Region+Including+Wine+Tastings&ei=UTF-8&fr2=p%3As%2Cv%3Av%2Cm%3Asb%2Crgn%3Atop&fr=mcafee&type=E210US1377G91912-E210US1377G91912#id=2&vid=026a78dfcc3a993e0d8d9db7212c7079&action=view',
     description: 'Explore Georgia\'s ancient wine region with tastings at traditional wineries and cellar tours',
   },
