@@ -27,13 +27,14 @@ export function TourExperience() {
       <div className="container px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center mb-10 md:mb-16">
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-balance mb-3 md:mb-4">
-            Golf & Tour (Review and listen to the spectators by clicking on a link of a photos)
+            Beyond the Greens
           </h2>
-          <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
-            We also understand that not every moment of a golf holiday needs to revolve around golf. 
-            Many of our itineraries include vineyard visits, skiing, cooking classes, and sightseeing, 
-            allowing you to enjoy a full-bodied travel experience. For those seeking total control, 
-            we offer custom and bespoke golf tour planning.
+          <p className="text-base md:text-lg text-muted-foreground leading-relaxed mb-4">
+            Golf is just the beginning. Combine your rounds with unforgettable cultural experiences, 
+            mountain adventures, and world-class wine tastings in Georgia's ancient vineyards.
+          </p>
+          <p className="text-sm text-muted-foreground italic">
+            Click on any photo to watch videos and hear from our guests
           </p>
         </div>
         
@@ -69,13 +70,20 @@ export function TourExperience() {
           ))}
         </div>
 
-        <div className="mx-auto max-w-3xl text-center px-4">
-          <p className="text-sm md:text-base text-foreground leading-relaxed">
-            Our tours are designed with friendliness and companionship in mind. You can choose the 
-            number of days and particular golf courses you'd love to play, want to include a luxury 
-            journey through mountains Kazbegi among skiing in fascinating ski resort of Gudauri or a 
-            spectacular wine tour in Kakheti region? <span className="font-semibold text-accent-bright">We'll make it happen.</span>
-          </p>
+        <div className="mx-auto max-w-3xl">
+          <div className="bg-gradient-to-br from-accent-bright/10 to-accent-bright/5 border border-accent-bright/20 rounded-2xl p-6 md:p-8 text-center shadow-lg">
+            <h3 className="text-xl md:text-2xl font-bold mb-4">Your Tour, Your Way</h3>
+            <p className="text-sm md:text-base text-foreground leading-relaxed mb-4">
+              Choose your golf courses, add mountain adventures in Kazbegi, skiing in Gudauri, 
+              or wine tours in Kakheti. Every itinerary is customized to your group's preferences.
+            </p>
+            <div className="flex flex-wrap justify-center gap-3 text-sm">
+              <span className="bg-background px-4 py-2 rounded-full font-medium shadow-sm">🏔️ Mountain Tours</span>
+              <span className="bg-background px-4 py-2 rounded-full font-medium shadow-sm">⛷️ Ski Packages</span>
+              <span className="bg-background px-4 py-2 rounded-full font-medium shadow-sm">🍷 Wine Tastings</span>
+              <span className="bg-background px-4 py-2 rounded-full font-medium shadow-sm">🏛️ Cultural Sites</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>

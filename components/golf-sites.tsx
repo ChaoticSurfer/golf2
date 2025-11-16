@@ -29,11 +29,20 @@ export function GolfSites() {
     <section id="golf-sites" className="py-12 md:py-20 bg-background scroll-mt-20">
       <div className="container px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center mb-10 md:mb-16">
+          <div className="inline-flex items-center gap-2 bg-accent-bright/10 border border-accent-bright/20 px-4 py-2 rounded-full text-sm font-medium text-accent-bright mb-4">
+            <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+              <path fillRule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clipRule="evenodd" />
+            </svg>
+            3 Championship Courses
+          </div>
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-balance mb-3 md:mb-4">
-            Golf Sites in Georgia
+            World-Class Golf in the Caucasus
           </h2>
-          <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
-            Golf sites in Georgia (for the video and photo gallery click on a link of a photo)
+          <p className="text-base md:text-lg text-muted-foreground leading-relaxed mb-2">
+            Play on European Tour Destinations member courses with stunning mountain and vineyard views
+          </p>
+          <p className="text-sm text-muted-foreground italic">
+            Click any course to watch videos and see photo galleries
           </p>
         </div>
         
