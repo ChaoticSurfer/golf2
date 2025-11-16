@@ -52,7 +52,7 @@ export function DownloadLeaflet() {
                       8-day championship golf tour with mountain skiing (8 Days / 7 Nights)
                     </p>
                     <a
-                      href="/images/SKI and GULF Tour in Georgia 2026_8_days.docx"
+                      href="/images/SKI and GOLF Tour in Georgia 2026_8_days.docx"
                       download
                       className="inline-flex items-center gap-2 text-sm font-medium text-accent-bright hover:text-accent-bright/80 transition-colors"
                     >

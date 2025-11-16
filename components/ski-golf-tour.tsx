@@ -449,56 +449,38 @@ export function SkiGolfTour() {
                   <li>Holy Trinity Cathedral (Sameba)</li>
                 </ul>
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-3 mt-5">
-                  <div className="relative h-40 rounded-lg overflow-hidden group">
-                    <img src="/images/ski-golf-tour-15.jpeg" alt="Tbilisi Hills Golf" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                    <p className="absolute bottom-3 left-3 text-white text-xs font-medium">Tbilisi Hills</p>
-                  </div>
-                  <div className="relative h-40 rounded-lg overflow-hidden group">
-                    <img src="/images/ski-golf-tour-16.jpeg" alt="Golf Course" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                    <p className="absolute bottom-3 left-3 text-white text-xs font-medium">Golf Course</p>
-                  </div>
-                  <div className="relative h-40 rounded-lg overflow-hidden group">
-                    <img src="/images/ski-golf-tour-17.jpeg" alt="Golf Club" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                    <p className="absolute bottom-3 left-3 text-white text-xs font-medium">Club House</p>
-                  </div>
-                  <div className="relative h-40 rounded-lg overflow-hidden group">
-                    <img src="/images/ski-golf-tour-18.jpeg" alt="Golf Tournament" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                    <p className="absolute bottom-3 left-3 text-white text-xs font-medium">Tournament</p>
-                  </div>
-                  <div className="relative h-40 rounded-lg overflow-hidden group">
-                    <img src="/images/ski-golf-tour-19.jpeg" alt="Restaurant" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                    <p className="absolute bottom-3 left-3 text-white text-xs font-medium">Restaurant ONO</p>
-                  </div>
-                  <div className="relative h-40 rounded-lg overflow-hidden group">
-                    <img src="/images/ski-golf-tour-20.jpeg" alt="Golf Facilities" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                    <p className="absolute bottom-3 left-3 text-white text-xs font-medium">Facilities</p>
-                  </div>
-                  <div className="relative h-40 rounded-lg overflow-hidden group">
-                    <img src="/images/ski-golf-tour-21.jpeg" alt="Holy Trinity" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                    <p className="absolute bottom-3 left-3 text-white text-xs font-medium">Holy Trinity</p>
-                  </div>
-                  <div className="relative h-40 rounded-lg overflow-hidden group">
-                    <img src="/images/ski-golf-tour-22.jpeg" alt="Narikala Fortress" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                    <p className="absolute bottom-3 left-3 text-white text-xs font-medium">Narikala Fortress</p>
-                  </div>
-                  <div className="relative h-40 rounded-lg overflow-hidden group">
-                    <img src="/images/ski-golf-tour-23.jpeg" alt="Tbilisi Winter" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                    <p className="absolute bottom-3 left-3 text-white text-xs font-medium">Tbilisi Winter</p>
-                  </div>
-                  <div className="relative h-40 rounded-lg overflow-hidden group">
-                    <img src="/images/ski-golf-tour-24.jpeg" alt="Bridge of Peace" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                    <p className="absolute bottom-3 left-3 text-white text-xs font-medium">Bridge of Peace</p>
-                  </div>
+                  {[
+                    { src: '/images/ski-golf-tour-15.jpeg', alt: 'Tbilisi Hills Golf Club' },
+                    { src: '/images/ski-golf-tour-16.jpeg', alt: 'Golf Course Views' },
+                    { src: '/images/ski-golf-tour-17.jpeg', alt: 'Club House' },
+                    { src: '/images/ski-golf-tour-18.jpeg', alt: 'Golf Tournament' },
+                    { src: '/images/ski-golf-tour-19.jpeg', alt: 'Restaurant ONO at Hills' },
+                    { src: '/images/ski-golf-tour-20.jpeg', alt: 'Golf Facilities' },
+                    { src: '/images/ski-golf-tour-21.jpeg', alt: 'Holy Trinity Cathedral' },
+                    { src: '/images/ski-golf-tour-22.jpeg', alt: 'Narikala Fortress' },
+                    { src: '/images/ski-golf-tour-23.jpeg', alt: 'Tbilisi in Winter' },
+                    { src: '/images/ski-golf-tour-24.jpeg', alt: 'Bridge of Peace' }
+                  ].map((img, idx) => (
+                    <ClickableImage
+                      key={idx}
+                      src={img.src}
+                      alt={img.alt}
+                      className="h-40"
+                      caption={img.alt}
+                      onClick={() => openImageModal(img.src, img.alt, [
+                        { src: '/images/ski-golf-tour-15.jpeg', alt: 'Tbilisi Hills Golf Club' },
+                        { src: '/images/ski-golf-tour-16.jpeg', alt: 'Golf Course Views' },
+                        { src: '/images/ski-golf-tour-17.jpeg', alt: 'Club House' },
+                        { src: '/images/ski-golf-tour-18.jpeg', alt: 'Golf Tournament' },
+                        { src: '/images/ski-golf-tour-19.jpeg', alt: 'Restaurant ONO at Hills' },
+                        { src: '/images/ski-golf-tour-20.jpeg', alt: 'Golf Facilities' },
+                        { src: '/images/ski-golf-tour-21.jpeg', alt: 'Holy Trinity Cathedral' },
+                        { src: '/images/ski-golf-tour-22.jpeg', alt: 'Narikala Fortress' },
+                        { src: '/images/ski-golf-tour-23.jpeg', alt: 'Tbilisi in Winter' },
+                        { src: '/images/ski-golf-tour-24.jpeg', alt: 'Bridge of Peace' }
+                      ], idx)}
+                    />
+                  ))}
                 </div>
               </AccordionContent>
             </AccordionItem>
@@ -529,44 +511,78 @@ export function SkiGolfTour() {
                 </ul>
                 <h4 className="font-semibold text-sm mt-4 mb-2">🏌️ Ambassadori Kachreti Golf Resort</h4>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-2 mt-3">
-                  {[25, 26, 27, 28, 29, 30, 31, 32, 33, 34].map((num) => (
-                    <div key={num} className="relative h-32 rounded-lg overflow-hidden group">
-                      <img src={`/images/ski-golf-tour-${num}.jpeg`} alt={`Ambassadori ${num}`} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-                    </div>
-                  ))}
+                  {[25, 26, 27, 28, 29, 30, 31, 32, 33, 34].map((num, idx) => {
+                    const allImages = [25, 26, 27, 28, 29, 30, 31, 32, 33, 34].map(n => ({
+                      src: `/images/ski-golf-tour-${n}.jpeg`,
+                      alt: `Ambassadori Kachreti Golf Resort - View ${n - 24}`
+                    }))
+                    return (
+                      <ClickableImage
+                        key={num}
+                        src={`/images/ski-golf-tour-${num}.jpeg`}
+                        alt={`Ambassadori Kachreti - View ${num - 24}`}
+                        className="h-32"
+                        onClick={() => openImageModal(`/images/ski-golf-tour-${num}.jpeg`, `Ambassadori Kachreti Golf Resort - View ${num - 24}`, allImages, idx)}
+                      />
+                    )
+                  })}
                 </div>
                 
                 <h4 className="font-semibold text-sm mt-4 mb-2">⛪ Bodbe Monastery</h4>
                 <div className="grid grid-cols-2 gap-2 mt-3">
-                  <div className="relative h-32 rounded-lg overflow-hidden group">
-                    <img src="/images/ski-golf-tour-35.jpeg" alt="Bodbe Monastery" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                  </div>
-                  <div className="relative h-32 rounded-lg overflow-hidden group">
-                    <img src="/images/ski-golf-tour-36.jpeg" alt="Bodbe Monastery" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                  </div>
+                  {[
+                    { src: '/images/ski-golf-tour-35.jpeg', alt: 'Bodbe Monastery - Exterior' },
+                    { src: '/images/ski-golf-tour-36.jpeg', alt: 'Bodbe Monastery - Interior' }
+                  ].map((img, idx) => (
+                    <ClickableImage
+                      key={idx}
+                      src={img.src}
+                      alt={img.alt}
+                      className="h-32"
+                      onClick={() => openImageModal(img.src, img.alt, [
+                        { src: '/images/ski-golf-tour-35.jpeg', alt: 'Bodbe Monastery - Exterior' },
+                        { src: '/images/ski-golf-tour-36.jpeg', alt: 'Bodbe Monastery - Interior' }
+                      ], idx)}
+                    />
+                  ))}
                 </div>
 
                 <h4 className="font-semibold text-sm mt-4 mb-2">🏘️ Signagi - City of Love</h4>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-2 mt-3">
-                  {[37, 38, 39, 40, 41, 42].map((num) => (
-                    <div key={num} className="relative h-32 rounded-lg overflow-hidden group">
-                      <img src={`/images/ski-golf-tour-${num}.jpeg`} alt={`Signagi ${num}`} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-                    </div>
-                  ))}
+                  {[37, 38, 39, 40, 41, 42].map((num, idx) => {
+                    const allImages = [37, 38, 39, 40, 41, 42].map(n => ({
+                      src: `/images/ski-golf-tour-${n}.jpeg`,
+                      alt: `Signagi - City of Love - View ${n - 36}`
+                    }))
+                    return (
+                      <ClickableImage
+                        key={num}
+                        src={`/images/ski-golf-tour-${num}.jpeg`}
+                        alt={`Signagi - View ${num - 36}`}
+                        className="h-32"
+                        onClick={() => openImageModal(`/images/ski-golf-tour-${num}.jpeg`, `Signagi - City of Love - View ${num - 36}`, allImages, idx)}
+                      />
+                    )
+                  })}
                 </div>
 
                 <h4 className="font-semibold text-sm mt-4 mb-2">🍷 Evening in Tbilisi & Georgian Culture</h4>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-2 mt-3">
-                  {[43, 44, 45, 46, 47, 48, 49, 50].map((num) => (
-                    <div key={num} className="relative h-32 rounded-lg overflow-hidden group">
-                      <img src={`/images/ski-golf-tour-${num}.jpeg`} alt={`Tbilisi ${num}`} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-                    </div>
-                  ))}
+                  {[43, 44, 45, 46, 47, 48, 49, 50].map((num, idx) => {
+                    const allImages = [43, 44, 45, 46, 47, 48, 49, 50].map(n => ({
+                      src: `/images/ski-golf-tour-${n}.jpeg`,
+                      alt: `Tbilisi Evening & Georgian Culture - View ${n - 42}`
+                    }))
+                    return (
+                      <ClickableImage
+                        key={num}
+                        src={`/images/ski-golf-tour-${num}.jpeg`}
+                        alt={`Tbilisi Culture - View ${num - 42}`}
+                        className="h-32"
+                        onClick={() => openImageModal(`/images/ski-golf-tour-${num}.jpeg`, `Tbilisi Evening & Georgian Culture - View ${num - 42}`, allImages, idx)}
+                      />
+                    )
+                  })}
                 </div>
               </AccordionContent>
             </AccordionItem>
@@ -602,12 +618,29 @@ export function SkiGolfTour() {
                   </li>
                 </ul>
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-3 mt-5">
-                  {[51, 52, 53, 54, 55, 56].map((num) => (
-                    <div key={num} className="relative h-40 rounded-lg overflow-hidden group">
-                      <img src={`/images/ski-golf-tour-${num}.jpeg`} alt={`Paragraph Tabori ${num}`} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                      <p className="absolute bottom-3 left-3 text-white text-xs font-medium">Paragraph Tabori</p>
-                    </div>
+                  {[
+                    { src: '/images/ski-golf-tour-51.jpeg', alt: 'Paragraph Tabori - Hotel & Golf Course' },
+                    { src: '/images/ski-golf-tour-52.jpeg', alt: 'Golf Course with TV Tower' },
+                    { src: '/images/ski-golf-tour-53.jpeg', alt: 'Waterfall at Golf Course' },
+                    { src: '/images/ski-golf-tour-54.jpeg', alt: 'Aerial View at Sunset' },
+                    { src: '/images/ski-golf-tour-55.jpeg', alt: 'Golf Course with Lake' },
+                    { src: '/images/ski-golf-tour-56.jpeg', alt: 'Golf Green at Sunset' }
+                  ].map((img, idx) => (
+                    <ClickableImage
+                      key={idx}
+                      src={img.src}
+                      alt={img.alt}
+                      className="h-40"
+                      caption={img.alt}
+                      onClick={() => openImageModal(img.src, img.alt, [
+                        { src: '/images/ski-golf-tour-51.jpeg', alt: 'Paragraph Tabori - Hotel & Golf Course' },
+                        { src: '/images/ski-golf-tour-52.jpeg', alt: 'Golf Course with TV Tower' },
+                        { src: '/images/ski-golf-tour-53.jpeg', alt: 'Waterfall at Golf Course' },
+                        { src: '/images/ski-golf-tour-54.jpeg', alt: 'Aerial View at Sunset' },
+                        { src: '/images/ski-golf-tour-55.jpeg', alt: 'Golf Course with Lake' },
+                        { src: '/images/ski-golf-tour-56.jpeg', alt: 'Golf Green at Sunset' }
+                      ], idx)}
+                    />
                   ))}
                 </div>
               </AccordionContent>
