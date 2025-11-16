@@ -19,9 +19,12 @@ export function Hero() {
           <h1 className="text-4xl font-bold tracking-tight text-balance leading-tight sm:text-5xl md:text-6xl lg:text-7xl">
             Golf Tour in Georgia by <span className="text-accent-bright">GeoTour</span>
           </h1>
-          <p className="mx-auto max-w-2xl text-base leading-relaxed text-muted-hero sm:text-lg md:text-xl">
-            Experience world-class golf in the heart of the Caucasus. We offer tailored experiences 
-            to match your playing style and personal taste, with every detail managed for you.
+          <p className="mx-auto max-w-3xl text-base leading-relaxed text-muted-hero sm:text-lg md:text-xl">
+            We understand that for many travelers, golf is more than just a sport - it's a way to explore 
+            the world, connect with like-minded people, and create lasting memories. We, at GeoTour offer 
+            tailored experiences to match your playing style and personal taste. Tours cater for golf-loving 
+            small or large groups. Every detail is managed - accommodation, transfers, tee times, equipment 
+            handling, thus giving you the freedom to focus on the golf, and the getaway.
           </p>
           <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:justify-center sm:gap-4">
             <Button size="lg" className="bg-accent-bright text-accent-bright-foreground hover:bg-accent-bright/90 shadow-lg hover:shadow-xl transition-all min-h-[48px]">
