@@ -44,22 +44,37 @@ export function Hero() {
         </div>
       </div>
       
-      {/* Contact Buttons - Top right on desktop, bottom on mobile */}
-      <div className="absolute z-20 
-        bottom-0 left-0 right-0 bg-black/50 backdrop-blur-sm border-t border-white/10 py-4 px-4
-        md:bottom-auto md:top-6 md:right-6 md:left-auto md:bg-transparent md:backdrop-blur-none md:border-0 md:p-0"
-      >
-        <div className="flex justify-center md:justify-end gap-3">
+      {/* Desktop: Top right buttons */}
+      <div className="absolute top-6 right-6 z-20 hidden md:flex gap-3">
+        <a 
+          href="tel:+995599156840" 
+          className="flex items-center gap-2 bg-white/90 hover:bg-white px-5 py-3 rounded-full text-sm font-medium text-gray-900 transition-all hover:scale-105 shadow-lg"
+        >
+          <Phone className="h-4 w-4 text-accent-bright" />
+          <span>Call Us</span>
+        </a>
+        <a 
+          href="mailto:golf@geotour.ge" 
+          className="flex items-center gap-2 bg-white/90 hover:bg-white px-5 py-3 rounded-full text-sm font-medium text-gray-900 transition-all hover:scale-105 shadow-lg"
+        >
+          <Mail className="h-4 w-4 text-accent-bright" />
+          <span>Email Us</span>
+        </a>
+      </div>
+
+      {/* Mobile: Bottom bar */}
+      <div className="absolute bottom-0 left-0 right-0 z-20 md:hidden bg-black/50 backdrop-blur-sm border-t border-white/10">
+        <div className="flex justify-center gap-4 py-4 px-4">
           <a 
             href="tel:+995599156840" 
-            className="flex items-center gap-2 bg-white/90 hover:bg-white px-5 py-3 rounded-full text-sm font-medium text-gray-900 transition-all hover:scale-105 shadow-lg"
+            className="flex items-center gap-2 bg-white/90 px-5 py-3 rounded-full text-sm font-medium text-gray-900"
           >
             <Phone className="h-4 w-4 text-accent-bright" />
             <span>Call Us</span>
           </a>
           <a 
             href="mailto:golf@geotour.ge" 
-            className="flex items-center gap-2 bg-white/90 hover:bg-white px-5 py-3 rounded-full text-sm font-medium text-gray-900 transition-all hover:scale-105 shadow-lg"
+            className="flex items-center gap-2 bg-white/90 px-5 py-3 rounded-full text-sm font-medium text-gray-900"
           >
             <Mail className="h-4 w-4 text-accent-bright" />
             <span>Email Us</span>
